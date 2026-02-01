@@ -1,0 +1,8 @@
+{
+  "name": "Hootopia.in",
+  "description": "An intelligent e-learning platform for students from Class 5th to 12th, offering curated study materials, video lectures, a marketplace for books/courses, and an AI-powered learning assistant (Hoot AI).",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
